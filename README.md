@@ -164,7 +164,7 @@ material = "flat"
 scenes = []     # List of string to import other scenes
 ```
 
-<img src="output/config_readme.png"/>
+<img src="config_readme.png"/>
 
 ---
 
