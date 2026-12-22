@@ -1,0 +1,104 @@
+[camera]
+resolution = {width = 1280, height = 720}
+position = {x = 0, y = -150, z = 50}
+rotation = {x = 0, y = 0, z = 0}
+field_of_view = 72.0
+
+[lights]
+ambient = 0.3
+diffuse = 0.7
+points = [
+    {pos = {x = 200, y = -50, z = 100}, col = {r = 255, g = 100, b = 100}},  # rouge à gauche
+    {pos = {x = -200, y = -50, z = 100}, col = {r = 100, g = 100, b = 255}}, # bleu à droite
+    {pos = {x = 0, y = 200, z = 200}, col = {r = 255, g = 255, b = 200}},    # blanc au dessus
+]
+directional = [
+    {pos = {x = 0.5, y = 1.0, z = -0.5}, col = {r = 200, g = 255, b = 200}}
+]
+
+[[objects]]
+object_type = "plane"
+axis = "Z"
+position = -20
+color = {r = 180, g = 180, b = 180}
+texture = ""
+material = "mirror"
+
+[[objects]]
+object_type = "sphere"
+center = {x = -80, y = 20, z = 10}
+r = 20
+color = {r = 255, g = 80, b = 80}
+texture = ""
+material = "flat"
+
+[[objects]]
+object_type = "cube"
+center = {x = -40, y = 30, z = 5}
+height = 30
+color = {r = 80, g = 200, b = 80}
+texture = ""
+material = "glass"
+
+[[objects]]
+object_type = "tanglecube"
+center = {x = 0, y = 30, z = 10}
+height = 30
+color = {r = 80, g = 130, b = 255}
+texture = ""
+material = "flat"
+
+[[objects]]
+object_type = "torus"
+center = {x = 50, y = 40, z = 15}
+r = 18
+color = {r = 255, g = 160, b = 30}
+texture = ""
+material = "flat"
+
+[[objects]]
+object_type = "triangle"
+center = {x = 0, y = 70, z = 0}
+v1 = {x = -100, y = 50, z = 0}
+v2 = {x = 30, y = 50, z = 50}
+color = {r = 220, g = 50, b = 220}
+texture = ""
+material = "flat"
+
+[[objects]]
+object_type = "cylinder"
+center = {x = -70, y = 60, z = 30}
+r = 15
+color = {r = 50, g = 220, b = 220}
+texture = ""
+material = "flat"
+
+[[objects]]
+object_type = "limited_cylinder"
+center = {x = -130, y = 50, z = 0}
+height = 30
+r = 12
+color = {r = 255, g = 180, b = 100}
+texture = ""
+material = "flat"
+
+[[objects]]
+object_type = "cone"
+center = {x = 90, y = 30, z = 10}
+angle = 18.0
+color = {r = 255, g = 230, b = 50}
+texture = ""
+material = "flat"
+
+[[objects]]
+object_type = "limited_cone"
+center = {x = 130, y = 10, z = 60}
+direction = {x = 0, y = 0, z = -1}
+angle = 22.0
+height = 55
+color = {r = 180, g = 100, b = 255}
+texture = ""
+material = "flat"
+
+[add_scenes]
+scenes = []

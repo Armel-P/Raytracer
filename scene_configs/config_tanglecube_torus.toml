@@ -1,0 +1,46 @@
+[camera]
+resolution = {width = 1280, height = 720}
+position = {x = 0, y = -100, z = 20}
+rotation = {x = 0, y = 0, z = 0}
+field_of_view = 72.0 # In degree
+
+[lights]
+ambient = 0.4
+diffuse = 0.6
+points = [{pos = {x = 400, y = 100, z = 500}, col = {r = 255, g = 255, b = 255}}]
+directional = []
+
+[[objects]]
+object_type = "cube"
+center = {x = 60, y = 5, z = 40}
+height = 25
+color = {r = 255, g = 64, b = 64}
+texture = ""
+material = "flat"
+
+[[objects]]
+object_type = "tanglecube"
+center = {x = 20, y = 5, z = 40}
+height = 25
+color = {r = 100, g = 100, b = 255}
+texture = ""
+material = "flat"
+
+[[objects]]
+object_type = "torus"
+center = {x = 0, y = 20, z = 20}
+r = 30
+color = {r = 64, g = 255, b = 64}
+texture = ""
+material = "flat"
+
+[[objects]]
+object_type = "plane"
+axis = "Z"
+position = -20
+color = {r = 64, g = 64, b = 255}
+texture = ""
+material = "flat"
+
+[add_scenes]
+scenes = []

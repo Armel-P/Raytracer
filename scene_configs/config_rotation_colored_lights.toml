@@ -1,0 +1,72 @@
+[camera]
+resolution = {width = 1280, height = 720}
+position = {x = 0, y = -140, z = 40}
+rotation = {x = 0, y = 0, z = 0}
+field_of_view = 72.0
+
+# Three colored lights surrounding the scene to make the colors obvious
+[lights]
+ambient = 0.15
+diffuse = 0.85
+points = [
+    {pos = {x = -200, y = -150, z = 200}, col = {r = 255, g = 60,  b = 60 }},
+    {pos = {x =  200, y = -150, z = 200}, col = {r = 60,  g = 255, b = 60 }},
+    {pos = {x =    0, y = -250, z = 400}, col = {r = 60,  g = 80,  b = 255}},
+]
+directional = []
+
+# Ground plane (white -> reveals the colored lights cleanly)
+[[objects]]
+object_type = "plane"
+axis = "Z"
+position = -20
+color = {r = 230, g = 230, b = 230}
+texture = ""
+material = "flat"
+
+# Limited cylinder tilted around X (axis points up-forward) - to test vertical rotation result
+[[objects]]
+object_type = "limited_cylinder"
+center = {x = -50, y = 0, z = -20}
+direction = {x = 0, y = -0.5, z = 1}
+r = 10
+height = 55.0
+color = {r = 255, g = 255, b = 255}
+texture = ""
+material = "flat"
+
+# Limited cylinder tilted around Z (axis rotated horizontally)
+[[objects]]
+object_type = "limited_cylinder"
+center = {x = -10, y = 0, z = -20}
+direction = {x = 0.5, y = 0, z = 1}
+r = 10
+height = 55.0
+color = {r = 255, g = 255, b = 255}
+texture = ""
+material = "flat"
+
+# Limited cone tilted around X
+[[objects]]
+object_type = "limited_cone"
+center = {x = 30, y = 0, z = 40}
+direction = {x = 0, y = -0.3, z = -1}
+angle = 22.0
+height = 55.0
+color = {r = 255, g = 255, b = 255}
+texture = ""
+material = "flat"
+
+# Limited cone tilted around Z (off-axis horizontal)
+[[objects]]
+object_type = "limited_cone"
+center = {x = 70, y = 0, z = 40}
+direction = {x = 0.4, y = 0, z = -1}
+angle = 22.0
+height = 55.0
+color = {r = 255, g = 255, b = 255}
+texture = ""
+material = "flat"
+
+[add_scenes]
+scenes = []

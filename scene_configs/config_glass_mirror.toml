@@ -1,0 +1,59 @@
+[camera]
+resolution = {width = 1920, height = 1080}
+position = {x = 0, y = -100, z = 30}
+rotation = {x = 0, y = 0, z = 0}
+field_of_view = 72.0
+
+[lights]
+ambient = 0.3
+diffuse = 0.7
+points = [{pos = {x = 300, y = 100, z = 400}, col = {r = 255, g = 255, b = 255}}]
+directional = []
+
+# Glass sphere - shows refraction and transparency
+[[objects]]
+object_type = "sphere"
+center = {x = -40, y = 0, z = 30}
+r = 25
+color = {r = 64, g = 255, b = 64}
+texture = ""
+material = "glass"
+
+# Mirror sphere - shows reflection
+[[objects]]
+object_type = "sphere"
+center = {x = 40, y = 0, z = 30}
+r = 25
+color = {r = 200, g = 200, b = 200}
+texture = ""
+material = "mirror"
+
+# Colored sphere behind glass to see through it
+[[objects]]
+object_type = "sphere"
+center = {x = -40, y = 50, z = 30}
+r = 20
+color = {r = 255, g = 0, b = 0}
+texture = ""
+material = "flat"
+
+# Colored sphere to the right for reflection
+[[objects]]
+object_type = "sphere"
+center = {x = 100, y = 20, z = 30}
+r = 15
+color = {r = 0, g = 255, b = 0}
+texture = ""
+material = "flat"
+
+# Ground plane
+[[objects]]
+object_type = "plane"
+axis = "Z"
+position = 0
+color = {r = 128, g = 128, b = 128}
+texture = ""
+material = "flat"
+
+[add_scenes]
+scenes = []
